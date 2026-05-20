@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔧 AI Toolbox - Interactive Tool Directory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🔧 AI Toolbox</h1>
+                <p class="subtitle">Find the right AI tool for your job</p>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Sidebar with Categories -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h2>Categories</h2>
+                    <button class="btn-icon" id="addCategoryBtn" title="Add new category">➕</button>
+                </div>
+                
+                <div class="categories-list" id="categoriesList">
+                    <!-- Categories will be populated by JavaScript -->
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main">
+                <!-- Search & Controls -->
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-bar" 
+                        placeholder="🔍 Search tools by name, feature, or tag..."
+                        autocomplete="off"
+                    >
+                    <div class="control-buttons">
+                        <button class="btn-primary" id="addToolBtn">➕ Add New Tool</button>
+                    </div>
+                </div>
+
+                <!-- Active Filters Display -->
+                <div id="activeFilters" class="active-filters"></div>
+
+                <!-- Tools Grid -->
+                <div class="tools-grid" id="toolsGrid">
+                    <!-- Tool cards will be populated by JavaScript -->
+                </div>
+
+                <!-- No Results Message -->
+                <div id="noResults" class="no-results" style="display: none;">
+                    <p>No tools found. Try adjusting your search or filters.</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Modal for Adding Tool -->
+    <div id="addToolModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeToolModal">✕</button>
+            <h2>➕ Add New Tool</h2>
+            <form id="addToolForm">
+                <div class="form-group">
+                    <label for="toolName">Tool Name *</label>
+                    <input type="text" id="toolName" required placeholder="Enter tool name">
+                </div>
+                <div class="form-group">
+                    <label for="toolCategory">Category *</label>
+                    <select id="toolCategory" required>
+                        <option value="">Select a category</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="toolEmoji">Emoji</label>
+                    <input type="text" id="toolEmoji" maxlength="2" placeholder="e.g., 🤖">
+                </div>
+                <div class="form-group">
+                    <label for="toolDescription">Description *</label>
+                    <textarea id="toolDescription" required rows="4" placeholder="Describe what this tool does..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="toolLink">Website Link</label>
+                    <input type="url" id="toolLink" placeholder="https://example.com">
+                </div>
+                <div class="form-group">
+                    <label for="toolTags">Tags (comma-separated)</label>
+                    <input type="text" id="toolTags" placeholder="e.g., automation, productivity, AI">
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelToolBtn">Cancel</button>
+                    <button type="submit" class="btn-primary">Save Tool</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Adding Category -->
+    <div id="addCategoryModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeCategoryModal">✕</button>
+            <h2>➕ Add New Category</h2>
+            <form id="addCategoryForm">
+                <div class="form-group">
+                    <label for="categoryName">Category Name *</label>
+                    <input type="text" id="categoryName" required placeholder="Enter category name">
+                </div>
+                <div class="form-group">
+                    <label for="categoryEmoji">Emoji *</label>
+                    <input type="text" id="categoryEmoji" maxlength="2" required placeholder="e.g., 🤖">
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelCategoryBtn">Cancel</button>
+                    <button type="submit" class="btn-primary">Add Category</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Tool Detail Modal -->
+    <div id="toolDetailModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeDetailModal">✕</button>
+            <div id="toolDetail">
+                <!-- Tool details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
