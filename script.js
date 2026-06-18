@@ -85,6 +85,7 @@ const DEFAULT_TOOLS = [
     { name: "Locofy", category: "UI/UX Design", emoji: "💻", description: "Turn Figma designs into production-ready code", link: "https://www.locofy.ai", tags: ["design-to-code", "UI", "development"] },
     { name: "GeniusUI", category: "UI/UX Design", emoji: "🧠", description: "AI UI component generator", link: "https://geniusui.app", tags: ["UI", "components", "design"] },
     { name: "Magician for Figma", category: "UI/UX Design", emoji: "✨", description: "AI-powered Figma plugin to generate copy, icons, and ideas", link: "https://www.magician.design", tags: ["Figma", "design", "automation"] },
+    { name: "Roblox GUI Maker", category: "UI/UX Design", emoji: "🎮", description: "Generate Roblox Studio GUI layouts and Lua starter code from prompts", link: "https://robloxguimaker.dev/", tags: ["Roblox", "Lua", "UI", "game-development"] },
     
     // DevOps & Infrastructure
     { name: "Ansible", category: "DevOps & Infrastructure", emoji: "🎯", description: "Automates infrastructure management with AI-powered playbooks", link: "https://www.ansible.com", tags: ["DevOps", "automation", "infrastructure"] },
