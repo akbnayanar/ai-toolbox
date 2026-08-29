@@ -12,6 +12,7 @@ const DEFAULT_CATEGORIES = [
     { name: "Creative & Content Creation", emoji: "🎬" },
     { name: "UI/UX Design", emoji: "🧑‍🎨" },
     { name: "DevOps & Infrastructure", emoji: "🏗️" },
+    { name: "Software Testing & QA", emoji: "🧪" },
     { name: "Marketing & Ads", emoji: "📈" },
     { name: "Influencer & UGC Creation", emoji: "📷" },
     { name: "Legal & Compliance", emoji: "📚" },
@@ -95,6 +96,9 @@ const DEFAULT_TOOLS = [
     { name: "New Relic", category: "DevOps & Infrastructure", emoji: "📈", description: "AI-driven insights for application performance monitoring and optimization", link: "https://newrelic.com", tags: ["monitoring", "APM", "DevOps"] },
     { name: "Seldon", category: "DevOps & Infrastructure", emoji: "🤖", description: "AI-powered platform for deploying machine learning models in production", link: "https://seldon.io", tags: ["ML", "deployment", "DevOps"] },
     { name: "GitLab", category: "DevOps & Infrastructure", emoji: "🦊", description: "Integrated CI/CD with AI features for pipeline optimization", link: "https://gitlab.com", tags: ["CI/CD", "DevOps", "Git"] },
+
+    // Software Testing & QA
+    { name: "Agent QA", category: "Software Testing & QA", emoji: "🧪", description: "Run natural-language web and mobile regression tests with persistent execution memory and UI adaptation", link: "https://github.com/vostride/agent-qa", tags: ["testing", "web", "mobile", "regression"] },
     
     // Marketing & Ads
     { name: "AdCreative.ai", category: "Marketing & Ads", emoji: "🎯", description: "Generate ad creatives for Facebook, Google, and more", link: "https://adcreative.ai", tags: ["advertising", "marketing", "generation"] },
