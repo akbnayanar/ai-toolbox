@@ -21,6 +21,7 @@ const DEFAULT_CATEGORIES = [
 ];
 
 const DEFAULT_TOOLS = [
+    {"name": "SealedIn", "category": "DevOps & Infrastructure", "emoji": "🔒", "description": "Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.", "link": "https://sealedin.ai/", "tags": ["privacy", "API", "MCP", "uncensored", "abliterated"]},
     // Education & Teaching
     { name: "ChatGPT", category: "Education & Teaching", emoji: "💬", description: "Lesson planning, quiz generation, simplified explanations", link: "https://openai.com", tags: ["education", "AI", "learning"] },
     { name: "Gamma", category: "Education & Teaching", emoji: "📊", description: "AI-based presentation creation", link: "https://gamma.app", tags: ["presentations", "education"] },
